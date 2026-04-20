@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Task Manager</h1>
+    <a href="/">Home</a> |
+    <a href="/add">Add Task</a> |
+    <a href="/tasks">View Tasks</a>
+    <hr>
+
+    {% block content %}{% endblock %}
+</body>
+</html>

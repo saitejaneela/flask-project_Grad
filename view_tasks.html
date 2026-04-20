@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Tasks</h2>
+
+{% for task in tasks %}
+<p>
+<b>{{ task.title }}</b> - {{ task.description }}
+<a href="/delete/{{ task.id }}">Delete</a>
+<a href="/edit/{{ task.id }}">Edit</a>
+</p>
+{% endfor %}
+
+{% endblock %}
